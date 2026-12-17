@@ -1,0 +1,28 @@
+# GestiónLocal
+
+Gestión diaria para restaurantes, bares y comercios. Turnos, personal y caja en un solo lugar, en la PC del local y sin depender de internet.
+
+## Qué resuelve
+
+- **Turnos y personal:** apertura de turnos de día y de noche, fichaje de entrada y salida, y cálculo automático de jornales.
+- **Propinas sin discusiones:** se reparten en partes iguales entre quienes trabajaron el turno, con el detalle de cada uno.
+- **Caja del turno:** conteo de billetes, ventas en efectivo y otros medios, caja inicial heredada del turno anterior y diferencia de caja al instante.
+- **Cierre en un clic:** al cerrar el turno se imprimen jornales, conteo y resumen, y el dueño recibe el cierre por correo.
+- **Estadísticas e historial:** ingresos, propinas, jornales y resultado por período, y el historial de cada empleado.
+- **Cadetes y carta:** pagos a repartidores por turno y carta del local.
+- **Módulos por local:** cada negocio activa solo lo que usa.
+
+## Pensado para el día a día
+
+- Funciona sin conexión: los datos viven en la PC del local.
+- Copia de seguridad automática todos los días.
+- Se actualiza sola al abrir, nunca en medio de un turno abierto.
+
+## Instalación
+
+Descargá el instalador `.exe` de la última versión en [Releases](../../releases/latest).
+Windows puede mostrar un aviso de SmartScreen la primera vez: tocá "Más información" y después "Ejecutar de todas formas". Las actualizaciones siguientes se instalan desde la app.
+
+## Contacto
+
+<tu correo o web>
